@@ -1,0 +1,23 @@
+services:
+  spoof-player:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    environment:
+      SPOOF_HOST: 0.0.0.0
+      SPOOF_PORT: 8787
+      SPOOF_AUTH_TOKEN: ${SPOOF_AUTH_TOKEN:-}
+      SPOOF_RATE_LIMIT_PER_MINUTE: ${SPOOF_RATE_LIMIT_PER_MINUTE:-120}
+
+      # Official Spotify app credentials (server-side only)
+      SPOTIFY_CLIENT_ID: ${SPOTIFY_CLIENT_ID:-}
+      SPOTIFY_CLIENT_SECRET: ${SPOTIFY_CLIENT_SECRET:-}
+
+      # SoundCloud public app client id
+      SOUNDCLOUD_CLIENT_ID: ${SOUNDCLOUD_CLIENT_ID:-}
+
+      # Optional local lawful audio folder inside the container
+      LOCAL_MUSIC_DIR: ${LOCAL_MUSIC_DIR:-}
+    volumes:
+      - ./music:/music:ro

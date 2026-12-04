@@ -1,0 +1,10 @@
+target/
+.git/
+.gitignore
+README.md
+docs/
+Dockerfile
+docker-compose.yml
+.config.toml
+.env
+*.md
