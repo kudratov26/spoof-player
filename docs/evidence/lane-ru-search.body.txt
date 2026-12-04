@@ -1,0 +1,5 @@
+{
+    "code": "MISSING_SIGNATURE_TOKEN",
+    "message": "Missing tokens",
+    "requestId": "09f5a6a7-f24a-4d41-9548-d5b59ade178d"
+}

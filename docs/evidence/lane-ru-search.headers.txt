@@ -1,0 +1,11 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 401 Unauthorized
+Server: nginx
+Date: Thu, 03 Dec 2026 14:14:10 GMT
+Content-Type: application/json
+Content-Length: 131
+Connection: keep-alive
+X-Request-Id: 09f5a6a7-f24a-4d41-9548-d5b59ade178d
+X-Error-Code: MISSING_SIGNATURE_TOKEN
+
