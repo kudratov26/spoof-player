@@ -1,0 +1,41 @@
+{
+  "collection": [
+    {
+      "id": 123456789,
+      "title": "Test Track",
+      "user": {
+        "username": "Test Artist",
+        "avatar_url": "https://i1.sndcdn.com/avatars-test-large.jpg"
+      },
+      "artwork_url": "https://i1.sndcdn.com/artworks-test-large.jpg",
+      "duration": 180000,
+      "permalink_url": "https://soundcloud.com/test/test-track",
+      "streamable": true,
+      "policy": "ALLOW",
+      "track_authorization": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.test",
+      "access": "playable",
+      "media": {
+        "transcodings": [
+          {
+            "url": "https://api-v2.soundcloud.com/media/test/hls",
+            "preset": "mp3_0_1",
+            "format": {
+              "protocol": "hls",
+              "mime_type": "audio/mpeg"
+            },
+            "quality": "sq"
+          },
+          {
+            "url": "https://api-v2.soundcloud.com/media/test/progressive",
+            "preset": "mp3_1_0",
+            "format": {
+              "protocol": "progressive",
+              "mime_type": "audio/mpeg"
+            },
+            "quality": "sq"
+          }
+        ]
+      }
+    }
+  ]
+}

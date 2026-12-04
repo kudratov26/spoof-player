@@ -1,0 +1,37 @@
+{
+  "tracks": {
+    "items": [
+      {
+        "id": "4uLU6hMCjMI75M1A2tKUQC",
+        "name": "Never Gonna Give You Up",
+        "artists": [
+          {
+            "name": "Rick Astley"
+          }
+        ],
+        "album": {
+          "name": "Whenever You Need Somebody",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/small",
+              "width": 64,
+              "height": 64
+            },
+            {
+              "url": "https://i.scdn.co/image/large",
+              "width": 640,
+              "height": 640
+            }
+          ]
+        },
+        "duration_ms": 213573,
+        "preview_url": "https://p.scdn.co/mp3-preview/example",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC"
+        },
+        "explicit": false,
+        "is_playable": true
+      }
+    ]
+  }
+}
